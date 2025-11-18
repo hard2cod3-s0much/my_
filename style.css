@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+    padding: 20px;
+}
+
+.resume {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.page-title {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.page-title h1 {
+    font-size: 22px;
+    margin: 0;
+    font-weight: 600;
+}
+
+header {
+    background: #3498db;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+header h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.note {
+    background: #fff3cd;
+    padding: 15px;
+    text-align: center;
+    font-style: italic;
+    margin: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #ffc107;
+}
+
+section {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.item {
+    background: #f8f9fa;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+}
+
+.item h4 {
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.hobbies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.hobbies span {
+    background: #3498db;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+p {
+    margin-bottom: 8px;
+}
+
+strong {
+    color: #2c3e50;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .resume {
+        border-radius: 10px;
+    }
+    
+    .page-title h1 {
+        font-size: 18px;
+    }
+    
+    header h2 {
+        font-size: 22px;
+    }
+    
+    .photo {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .hobbies {
+        justify-content: center;
+    }
+}
+
+@keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.photo {
+    transition: all 0.5s ease;
+}
+.photo:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.item {
+    transition: all 0.5s ease;
+}
+.item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.hobbies span {
+    transition: all 0.5s ease;
+}
+.hobbies span:hover {
+    transform: scale(1.1);
+    background: linear-gradient(135deg, #ff6b6b, #ffa726);
+}
+
+section {
+    transition: all 0.5s ease;
+}
+section:hover {
+    background: rgba(255,255,255,0.8);
+}
+section:last-child {
+    background: linear-gradient(135deg, #f8f9fa, #e8f4fd);
+    border-radius: 10px;
+    margin: 10px;
+    border-left: 4px solid #3498db;
+}
+
+section:last-child:hover {
+    background: linear-gradient(135deg, #e8f4fd, #d1ecf1);
+    transform: translateX(5px);
+    transition: all 0.5s ease;
+}
